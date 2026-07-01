@@ -1,0 +1,5 @@
+// Top-level build file. Android Studio may prompt you to upgrade these versions
+// on first open — accepting the upgrade is fine.
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}

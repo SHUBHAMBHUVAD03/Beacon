@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MeshChat</string>
+    <string name="hint_message">Type a message…</string>
+    <string name="action_send">Send</string>
+    <string name="mesh_service_channel">Mesh</string>
+    <string name="mesh_service_running">MeshChat is relaying nearby</string>
+</resources>
